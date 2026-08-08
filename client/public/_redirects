@@ -1,0 +1,8 @@
+# Single Page Application routing (avoids 404 on refresh)
+/*    /index.html   200
+
+# Proxy API requests to your hosted backend (replace with your production backend URL)
+# /all       https://your-backend-url.onrender.com/all      200
+# /add       https://your-backend-url.onrender.com/add      200
+# /delete/*  https://your-backend-url.onrender.com/delete/:splat 200
+# /auth/*    https://your-backend-url.onrender.com/auth/:splat   200
